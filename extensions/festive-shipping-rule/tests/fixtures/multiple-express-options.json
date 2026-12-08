@@ -1,0 +1,53 @@
+{
+  "payload": {
+    "export": "cart-delivery-options-transform-run",
+    "target": "cart.delivery-options.transform.run",
+    "input": {
+      "shop": {
+        "festiveSettings": {
+          "festiveDayActive": {
+            "jsonValue": true
+          }
+        }
+      },
+      "cart": {
+        "deliveryGroups": [
+          {
+            "deliveryOptions": [
+              {
+                "handle": "standard",
+                "title": "Standard",
+                "code": "Standard"
+              },
+              {
+                "handle": "express-shipping",
+                "title": "Express Shipping",
+                "code": "Express Shipping"
+              },
+              {
+                "handle": "express-overnight",
+                "title": "Express Delivery",
+                "code": "EXPRESS_OVERNIGHT"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "deliveryOptionHide": {
+            "deliveryOptionHandle": "express-shipping"
+          }
+        },
+        {
+          "deliveryOptionHide": {
+            "deliveryOptionHandle": "express-overnight"
+          }
+        }
+      ]
+    }
+  }
+}
+

@@ -1,0 +1,20 @@
+query CartDeliveryOptionsTransformRunInput {
+  shop {
+    festiveSettings: metaobject(
+      handle: { type: "$app:store_settings", handle: "default" }
+    ) {
+      festiveDayActive: field(key: "festive_day_active") {
+        jsonValue
+      }
+    }
+  }
+  cart {
+    deliveryGroups {
+      deliveryOptions {
+        handle
+        title
+        code
+      }
+    }
+  }
+}

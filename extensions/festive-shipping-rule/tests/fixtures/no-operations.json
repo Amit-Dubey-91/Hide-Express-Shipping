@@ -1,0 +1,32 @@
+{
+  "payload": {
+    "export": "cart-delivery-options-transform-run",
+    "target": "cart.delivery-options.transform.run",
+    "input": {
+      "shop": {
+        "festiveSettings": null
+      },
+      "cart": {
+        "deliveryGroups": [
+          {
+            "deliveryOptions": [
+              {
+                "handle": "standard",
+                "title": "Standard",
+                "code": "Standard"
+              },
+              {
+                "handle": "express",
+                "title": "Express",
+                "code": "Express"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": []
+    }
+  }
+}

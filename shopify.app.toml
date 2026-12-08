@@ -1,0 +1,32 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "898fd343a825faa4014525d2fdab38f1"
+name = "Festive Shipping Customization"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2027-01"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_delivery_customizations,read_metaobjects,write_metaobjects"
+
+[auth]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
+
+[metaobjects.app.store_settings]
+name = "Store Settings"
+access.admin = "merchant_read_write"
+
+[metaobjects.app.store_settings.fields.festive_day_active]
+name = "Festive Day Active"
+type = "boolean"
+
+[metaobjects.app.store_settings.fields.festive_message]
+name = "Festive Message"
+type = "single_line_text_field"

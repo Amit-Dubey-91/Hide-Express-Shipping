@@ -1,0 +1,42 @@
+{
+  "payload": {
+    "export": "cart-delivery-options-transform-run",
+    "target": "cart.delivery-options.transform.run",
+    "input": {
+      "shop": {
+        "festiveSettings": {
+          "festiveDayActive": {
+            "jsonValue": true
+          }
+        }
+      },
+      "cart": {
+        "deliveryGroups": [
+          {
+            "deliveryOptions": [
+              {
+                "handle": "standard",
+                "title": "Standard",
+                "code": "Standard"
+              },
+              {
+                "handle": "economy",
+                "title": "Economy",
+                "code": "Economy"
+              },
+              {
+                "handle": "expression-courier",
+                "title": "Expression Courier",
+                "code": "EXPRESSION"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": []
+    }
+  }
+}
+

@@ -1,0 +1,38 @@
+{
+  "payload": {
+    "export": "cart-delivery-options-transform-run",
+    "target": "cart.delivery-options.transform.run",
+    "input": {
+      "shop": {
+        "festiveSettings": {
+          "festiveDayActive": {
+            "jsonValue": true
+          }
+        }
+      },
+      "cart": {
+        "deliveryGroups": [
+          {
+            "deliveryOptions": [
+              {
+                "handle": "express-only",
+                "title": "Express",
+                "code": "Express"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "deliveryOptionHide": {
+            "deliveryOptionHandle": "express-only"
+          }
+        }
+      ]
+    }
+  }
+}
+

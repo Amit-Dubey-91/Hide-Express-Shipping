@@ -1,0 +1,43 @@
+{
+  "payload": {
+    "export": "cart-delivery-options-transform-run",
+    "target": "cart.delivery-options.transform.run",
+    "input": {
+      "shop": {
+        "festiveSettings": {
+          "festiveDayActive": {
+            "jsonValue": true
+          }
+        }
+      },
+      "cart": {
+        "deliveryGroups": [
+          {
+            "deliveryOptions": [
+              {
+                "handle": "standard-shipping",
+                "title": "Standard",
+                "code": "STD"
+              },
+              {
+                "handle": "priority-air",
+                "title": "Priority Air",
+                "code": "EXPRESS_AIR"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "deliveryOptionHide": {
+            "deliveryOptionHandle": "priority-air"
+          }
+        }
+      ]
+    }
+  }
+}
+
